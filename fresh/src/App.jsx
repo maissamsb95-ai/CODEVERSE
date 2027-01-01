@@ -57,7 +57,7 @@ function Portal({p,onClick,near,lang}){
 }
 function Building({x,z,h=4,color='#24568a'}){
  return <group position={[x,0,z]}>
-  <mesh position={[0,h/2,0]} castShadow><boxGeometry args={[2.5,h,2.5]}/><meshStandardMaterial color="#111a34" metalness:.7 roughness:.32/></mesh>
+  <mesh position={[0,h/2,0]} castShadow><boxGeometry args={[2.5,h,2.5]}/><meshStandardMaterial color="#111a34" metalness={.7} roughness={.32}/></mesh>
   <mesh position={[0,h+.05,0]}><boxGeometry args={[2.62,.08,2.62]}/><meshStandardMaterial color={color} emissive={color} emissiveIntensity={1.2}/></mesh>
   {[-.7,0,.7].map(v=><mesh key={v} position={[v,h/2,1.26]}><boxGeometry args={[.2,h*.72,.03]}/><meshBasicMaterial color={color}/></mesh>)}
  </group>
